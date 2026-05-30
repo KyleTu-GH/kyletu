@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>杜志峰 Kyle - 企業講師簡介</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Google Fonts: Playfair Display (襯線) & Lato (無襯線) -->
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'pb-black': '#0a0a0a',
+                        'pb-dark': '#141414',
+                        'pb-gold': '#D4AF37',       /* 經典金色 */
+                        'pb-gold-light': '#F3E5AB',
+                        'pb-white': '#f8f8f8',
+                        'pb-gray': '#e5e5e5',
+                        'pb-text-muted': '#888888'
+                    },
+                    fontFamily: {
+                        sans: ['Lato', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #f8f8f8;
+            font-family: 'Lato', sans-serif;
+            background-image: radial-gradient(circle at center, #1a1a1a 0%, #0a0a0a 100%);
+        }
+        h1, h2, h3, .font-serif {
+            font-family: '"Playfair Display"', serif;
+        }
+        /* 金色文字 */
+        .text-gold {
+            color: #D4AF37;
+        }
+        /* 雜誌風格首字放大 */
+        .drop-cap::first-letter {
+            font-family: '"Playfair Display"', serif;
+            font-size: 3rem;
+            float: left;
+            line-height: 1;
+            padding-right: 0.5rem;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        /* 奢華卡片懸浮效果 */
+        .luxury-card {
+            background: linear-gradient(145deg, #181818, #0f0f0f);
+            border: 1px solid #333;
+            transition: all 0.4s ease;
+        }
+        .luxury-card:hover {
+            transform: translateY(-5px);
+            border-color: #D4AF37;
+            box-shadow: 0 10px 30px -10px rgba(212, 175, 55, 0.15);
+        }
+        /* 經典分隔線 */
+        .classic-divider {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            margin: 4rem 0;
+            color: #D4AF37;
+        }
+        .classic-divider::before,
+        .classic-divider::after {
+            content: '';
+            flex: 1;
+            border-bottom: 1px solid #333;
+        }
+        .classic-divider:not(:empty)::before {
+            margin-right: 1.5em;
+        }
+        .classic-divider:not(:empty)::after {
+            margin-left: 1.5em;
+        }
+        /* 領結圖示動畫 */
+        .bowtie-icon {
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+        .luxury-card:hover .bowtie-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-pb-gold selection:text-black">
+
+<nav class="fixed w-full z-50 bg-pb-black/90 backdrop-blur-md border-b border-[#333]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-20 items-center">
+            <div class="flex-shrink-0 flex items-center">
+                <span class="text-2xl font-serif font-bold tracking-widest text-pb-white uppercase">Kyle <span class="text-pb-gold italic">Tu</span></span>
+            </div>
+            <div class="hidden md:block">
+                <div class="ml-10 flex items-baseline space-x-8">
+                    <a href="#about" class="text-pb-gray hover:text-pb-gold px-3 py-2 text-sm font-medium tracking-widest uppercase transition-colors">About</a>
+                    <a href="#expertise" class="text-pb-gray hover:text-pb-gold px-3 py-2 text-sm font-medium tracking-widest uppercase transition-colors">Expertise</a>
+                    <a href="#experience" class="text-pb-gray hover:text-pb-gold px-3 py-2 text-sm font-medium tracking-widest uppercase transition-colors">Experience</a>
+                </div>
+            </div>
+            <!-- Mobile menu button -->
+            <div class="-mr-2 flex md:hidden">
+                <button type="button" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="inline-flex items-center justify-center p-2 text-pb-gold hover:text-pb-white focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
+                    <span class="sr-only">開啟主選單</span>
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="md:hidden hidden bg-pb-dark border-b border-[#333]" id="mobile-menu">
+        <div class="px-4 pt-2 pb-6 space-y-2 sm:px-3 text-center">
+            <a href="#about" class="text-pb-gray hover:text-pb-gold block px-3 py-3 text-base font-serif tracking-widest uppercase border-b border-[#222]">About</a>
+            <a href="#expertise" class="text-pb-gray hover:text-pb-gold block px-3 py-3 text-base font-serif tracking-widest uppercase border-b border-[#222]">Expertise</a>
+            <a href="#experience" class="text-pb-gray hover:text-pb-gold block px-3 py-3 text-base font-serif tracking-widest uppercase">Experience</a>
+        </div>
+    </div>
+</nav>
+
+<main class="pt-20">
+    <section id="about" class="relative overflow-hidden pt-16 pb-20 lg:pt-32 lg:pb-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
+                <!-- Text Content -->
+                <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left order-2 lg:order-1 mt-12 lg:mt-0">
+                    <p class="text-pb-gold tracking-widest uppercase text-sm font-bold mb-4 font-sans"><i class="fas fa-gem mr-2"></i>Professional Corporate Trainer</p>
+                    <h1 class="text-5xl font-serif text-pb-white sm:text-6xl md:text-7xl mb-2">
+                        <span class="block font-bold">杜志峰</span>
+                    </h1>
+                    <h2 class="text-3xl font-serif text-pb-gold italic mb-8">Kyle Tu</h2>
+                    
+                    <p class="mt-3 text-base text-pb-gray sm:mt-5 sm:text-lg lg:text-lg xl:text-xl font-light leading-relaxed drop-cap">
+                        專注於組織目標管理、跨世代影響力溝通，致力於協助企業將策略轉化為具體行動。以優雅的姿態解決複雜的管理難題，引領企業走向卓越。
+                    </p>
+                    
+                    <div class="mt-10 pt-8 border-t border-[#333]">
+                        <h3 class="text-pb-white font-serif text-xl mb-4">Current Positions</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center text-pb-gray">
+                                <i class="fas fa-play text-pb-gold text-xs mr-4"></i>
+                                <span class="tracking-wide">專業企業講師</span>
+                            </li>
+                            <li class="flex items-center text-pb-gray">
+                                <i class="fas fa-play text-pb-gold text-xs mr-4"></i>
+                                <span class="tracking-wide">中華OGSM目標管理協會 <span class="text-pb-white italic">副理事長</span></span>
+                            </li>
+                            <li class="flex items-center text-pb-gray">
+                                <i class="fas fa-play text-pb-gold text-xs mr-4"></i>
+                                <span class="tracking-wide">大大讀書 <span class="text-pb-white italic">領讀人</span></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Profile Image -->
+                <div class="relative sm:max-w-md sm:mx-auto lg:max-w-none lg:mx-0 lg:col-span-6 lg:flex lg:items-center order-1 lg:order-2">
+                    <div class="relative mx-auto w-full group">
+                        <!-- 裝飾外框 -->
+                        <div class="absolute -inset-4 border border-pb-gold/60 rounded-sm transform translate-x-4 translate-y-4 transition-transform group-hover:translate-x-2 group-hover:translate-y-2"></div>
+                        <div class="absolute -inset-4 border border-[#333] rounded-sm transform -translate-x-2 -translate-y-2"></div>
+                        
+                        <!-- 照片主體 -->
+                        <div class="relative bg-pb-dark p-2 z-10 shadow-[0_0_30px_rgba(212,175,55,0.15)] group-hover:shadow-[0_0_40px_rgba(212,175,55,0.3)] transition-shadow duration-500">
+                            <!-- 請將 src 裡面的網址替換為您的新照片網址。若要使用 Gemini_自介.pptx 中的照片，請將其轉存為圖片檔後取得網址。 -->
+                            <img class="relative w-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-[1.02]" src="https://storage.googleapis.com/chat-engine-prod-images/f773410a-31eb-4751-bb38-0283c74070a7.png" alt="杜志峰 Kyle 講師照片">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-[#0f0f0f] border-y border-[#222]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- 經歷 -->
+                <div>
+                    <h3 class="text-3xl font-serif text-pb-white mb-8 pb-4 border-b border-pb-gold inline-block">
+                        Past Experience
+                    </h3>
+                    <div class="space-y-6 relative before:absolute before:inset-0 before:ml-2.5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-[#333] before:to-transparent">
+                        
+                        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                            <div class="flex items-center justify-center w-6 h-6 rounded-full border border-pb-gold bg-pb-black text-pb-gold shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow drop-shadow-md z-10">
+                                <div class="w-2 h-2 bg-pb-gold rounded-full"></div>
+                            </div>
+                            <div class="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded luxury-card">
+                                <div class="flex items-center justify-between mb-1">
+                                    <h4 class="font-bold text-pb-white text-lg">總經理</h4>
+                                </div>
+                                <p class="text-pb-gold text-sm font-serif italic mb-2">華銧照明有限公司</p>
+                            </div>
+                        </div>
+
+                        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                            <div class="flex items-center justify-center w-6 h-6 rounded-full border border-[#444] bg-pb-black text-[#555] shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10"></div>
+                            <div class="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded luxury-card">
+                                <h4 class="font-bold text-pb-white text-lg">副理事長</h4>
+                                <p class="text-pb-gray text-sm font-serif italic mb-2">台灣照明人協會</p>
+                            </div>
+                        </div>
+
+                        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                            <div class="flex items-center justify-center w-6 h-6 rounded-full border border-[#444] bg-pb-black text-[#555] shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10"></div>
+                            <div class="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded luxury-card">
+                                <h4 class="font-bold text-pb-white text-lg">監事</h4>
+                                <p class="text-pb-gray text-sm font-serif italic mb-2">台灣照明公會</p>
+                            </div>
+                        </div>
+
+                        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                            <div class="flex items-center justify-center w-6 h-6 rounded-full border border-[#444] bg-pb-black text-[#555] shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10"></div>
+                            <div class="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded luxury-card">
+                                <h4 class="font-bold text-pb-white text-lg">產品經理</h4>
+                                <p class="text-pb-gray text-sm font-serif italic mb-2">明基電通集團(BenQ) 通訊事業群</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- 認證/學歷 -->
+                <div>
+                    <h3 class="text-3xl font-serif text-pb-white mb-8 pb-4 border-b border-pb-gold inline-block">
+                        Education & Certifications
+                    </h3>
+                    <div class="space-y-6">
+                        <div class="luxury-card p-6 flex items-start gap-4">
+                            <div class="text-pb-gold text-2xl pt-1 bowtie-icon">
+                                <i class="fas fa-ribbon"></i>
+                            </div>
+                            <a href="https://www.ogsmclub.org/" target="_blank" rel="noopener noreferrer" class="block group cursor-pointer w-full">
+                                <h4 class="text-xl font-serif text-pb-white mb-1 group-hover:text-pb-gold transition-colors duration-300">認證顧問講師</h4>
+                                <p class="text-pb-gold text-sm tracking-wide group-hover:text-pb-white transition-colors duration-300">中華目標管理OGSM協會 <i class="fas fa-external-link-alt text-[10px] ml-1 opacity-70"></i></p>
+                            </a>
+                        </div>
+                        
+                        <div class="luxury-card p-6 flex items-start gap-4">
+                            <div class="text-pb-gold text-2xl pt-1 bowtie-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <a href="https://udn.com/" target="_blank" rel="noopener noreferrer" class="block group cursor-pointer w-full">
+                                <h4 class="text-xl font-serif text-pb-white mb-1 group-hover:text-pb-gold transition-colors duration-300">AL 加速式學習</h4>
+                                <p class="text-pb-gold text-sm tracking-wide group-hover:text-pb-white transition-colors duration-300">課程引導師 / 課程設計師 <i class="fas fa-external-link-alt text-[10px] ml-1 opacity-70"></i></p>
+                            </a>
+                        </div>
+
+                        <div class="luxury-card p-6 flex items-start gap-4">
+                            <div class="text-pb-gold text-2xl pt-1 bowtie-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-serif text-pb-white mb-1">企管碩士 MBA</h4>
+                                <p class="text-pb-gold text-sm tracking-wide">美國伊利諾大學香檳分校 (UIUC)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="expertise" class="py-24 relative bg-pb-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <p class="text-pb-gold tracking-widest uppercase text-sm font-bold mb-2">Areas of</p>
+                <h2 class="text-4xl md:text-5xl font-serif text-pb-white mb-6">Expertise</h2>
+                <div class="w-24 h-px bg-pb-gold mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 專長一 -->
+                <div class="luxury-card p-10 text-center group">
+                    <div class="w-16 h-16 mx-auto rounded-full border border-pb-gold flex items-center justify-center mb-6 transition-transform duration-500 group-hover:scale-110 group-hover:bg-pb-gold group-hover:text-pb-black text-pb-gold">
+                        <i class="fas fa-chess-knight text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif text-pb-white mb-3">目標管理 (OGSM)</h3>
+                    <p class="text-pb-gold text-sm font-italic mb-6">目標設定－策略執行－行動檢核</p>
+                    <p class="text-pb-gray font-light leading-relaxed text-sm">
+                        協助企業導入 OGSM 方法論，將高層願景精準轉化為基層可執行的具體行動，確保組織上下目標對齊，提升執行力。
+                    </p>
+                </div>
+
+                <!-- 專長二 -->
+                <div class="luxury-card p-10 text-center group">
+                    <div class="w-16 h-16 mx-auto rounded-full border border-pb-gold flex items-center justify-center mb-6 transition-transform duration-500 group-hover:scale-110 group-hover:bg-pb-gold group-hover:text-pb-black text-pb-gold">
+                        <i class="fas fa-comments text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif text-pb-white mb-3">利害關係人管理</h3>
+                    <p class="text-pb-gold text-sm font-italic mb-6">影響力溝通－跨部門協作</p>
+                    <p class="text-pb-gray font-light leading-relaxed text-sm">
+                        強化橫向與縱向溝通技巧，破除部門本位主義。透過影響力溝通，建立共識，促進企業內部高效協作與專案順利推動。
+                    </p>
+                </div>
+
+                <!-- 專長三 -->
+                <div class="luxury-card p-10 text-center group">
+                    <div class="w-16 h-16 mx-auto rounded-full border border-pb-gold flex items-center justify-center mb-6 transition-transform duration-500 group-hover:scale-110 group-hover:bg-pb-gold group-hover:text-pb-black text-pb-gold">
+                        <i class="fas fa-crown text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif text-pb-white mb-3">傳承與接班</h3>
+                    <p class="text-pb-gold text-sm font-italic mb-6">跨世代溝通與對話</p>
+                    <p class="text-pb-gray font-light leading-relaxed text-sm">
+                        針對不同世代價值觀差異，提供有效的對話框架。協助企業建立友善的跨世代溝通文化，為知識傳承與順利接班鋪路。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-24 bg-[#0a0a0a] relative">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/dark-matter.png')] opacity-20 pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="classic-divider">
+                <i class="fas fa-gem text-pb-gold text-xl mx-4"></i>
+            </div>
+            
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif text-pb-white mb-4">Client Portfolio</h2>
+                <p class="mt-4 max-w-2xl text-lg text-pb-gray mx-auto font-light italic">
+                    豐富的授課與輔導經歷，橫跨多個產業領域
+                </p>
+            </div>
+
+            <!-- 以極簡文字排版呈現客戶名單 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16">
+                
+                <div class="border-t border-[#333] pt-6">
+                    <h3 class="text-xl font-serif text-pb-gold mb-6 tracking-widest uppercase">Technology</h3>
+                    <ul class="space-y-3 font-light text-pb-gray">
+                        <li>富采光電 (隆達、晶元)</li>
+                        <li>光寶科技</li>
+                        <li>Yahoo台灣</li>
+                        <li>大中積體電路</li>
+                        <li>Ocard 奧理科技</li>
+                    </ul>
+                </div>
+
+                <div class="border-t border-[#333] pt-6">
+                    <h3 class="text-xl font-serif text-pb-gold mb-6 tracking-widest uppercase">Finance</h3>
+                    <ul class="space-y-3 font-light text-pb-gray">
+                        <li>國泰世華銀行</li>
+                        <li>台新金控</li>
+                        <li>合庫人壽</li>
+                    </ul>
+                </div>
+
+                <div class="border-t border-[#333] pt-6">
+                    <h3 class="text-xl font-serif text-pb-gold mb-6 tracking-widest uppercase">Service & Mfg</h3>
+                    <ul class="space-y-3 font-light text-pb-gray">
+                        <li>遠傳電信</li>
+                        <li>Panasonic</li>
+                        <li>亞翔工程</li>
+                        <li>連達國際</li>
+                        <li>快點行銷</li>
+                        <li>一方生活 / 全居資產</li>
+                        <li>安信基電 / 馳晨智宅</li>
+                    </ul>
+                </div>
+
+                <div class="border-t border-[#333] pt-6">
+                    <h3 class="text-xl font-serif text-pb-gold mb-6 tracking-widest uppercase">Bio & Food</h3>
+                    <ul class="space-y-3 font-light text-pb-gray">
+                        <li>法商賽諾菲製藥</li>
+                        <li>毛寶</li>
+                        <li>逢興生技</li>
+                        <li>台灣荃新</li>
+                        <li>碁富食品</li>
+                        <li>宜果國際</li>
+                    </ul>
+                </div>
+
+                <div class="border-t border-[#333] pt-6">
+                    <h3 class="text-xl font-serif text-pb-gold mb-6 tracking-widest uppercase">Institutions</h3>
+                    <ul class="space-y-3 font-light text-pb-gray">
+                        <li>佛光山</li>
+                        <li>國立台北大學</li>
+                        <li>勞動部職涯發展中心</li>
+                        <li>TIDE台灣國際室設博覽會</li>
+                        <li>台灣照明人協會</li>
+                        <li>AAMA 創業平台</li>
+                        <li>紡織業拓展會</li>
+                        <li>OGSM海外班-馬來西亞</li>
+                    </ul>
+                </div>
+
+                <div class="border-t border-[#333] pt-6">
+                    <h3 class="text-xl font-serif text-pb-gold mb-6 tracking-widest uppercase">Online & Talks</h3>
+                    <ul class="space-y-3 font-light text-pb-gray">
+                        <li>Hahow 好學校 - OGSM</li>
+                        <li>言果學習</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="bg-pb-black border-t border-[#222] py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl font-serif text-pb-white mb-2 uppercase tracking-widest">Kyle <span class="text-pb-gold italic lowercase">Tu</span></h2>
+        <p class="text-pb-text-muted text-sm tracking-widest uppercase mb-8 font-serif">Corporate Trainer & OGSM Expert</p>
+        
+        <div class="flex justify-center space-x-8 mb-12">
+            <a href="#" class="text-pb-gray hover:text-pb-gold transition-colors duration-300" title="LinkedIn">
+                <span class="sr-only">LinkedIn</span>
+                <i class="fab fa-linkedin-in text-xl"></i>
+            </a>
+            <a href="#" class="text-pb-gray hover:text-pb-gold transition-colors duration-300" title="Email">
+                <span class="sr-only">Email</span>
+                <i class="far fa-envelope text-xl"></i>
+            </a>
+        </div>
+        
+        <div class="border-t border-[#222] pt-8">
+            <p class="text-xs text-[#555] tracking-widest uppercase font-serif">
+                &copy; <script>document.write(new Date().getFullYear())</script> Kyle Tu. All rights reserved.
+            </p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
